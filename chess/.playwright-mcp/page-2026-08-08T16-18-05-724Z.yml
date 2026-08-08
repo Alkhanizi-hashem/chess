@@ -1,0 +1,20 @@
+- generic [ref=f2e5]:
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - group:
+              - generic [ref=f2e14]: R
+              - generic [ref=f2e15]: REGALIA
+              - generic [ref=f2e16]: The noble game, reimagined
+              - generic [ref=f2e17]: THE NEXT MOVE IS YOURS
+              - generic [ref=f2e18]: Play with purpose.
+              - generic [ref=f2e19]: Enter a global salon of strategy. Find a worthy rival, invite a friend, and let every move tell a story.
+              - generic [ref=f2e20]: H
+              - generic [ref=f2e21]: Hashem
+              - generic [ref=f2e22]: 1248 rapid rating
+              - button "FIND AN OPPONENT" [active] [ref=f2e23]
+              - button "INVITE A FRIEND" [ref=f2e24]
+              - generic [ref=f2e25]: Rapid · 10 min Rated matchmaking
+              - generic [ref=f2e26]: 2,418 players in the salon

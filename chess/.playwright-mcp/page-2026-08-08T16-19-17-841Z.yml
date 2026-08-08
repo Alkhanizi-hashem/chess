@@ -1,0 +1,82 @@
+- generic [ref=f2e5]:
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - button "Leave game" [active] [ref=f2e40]
+            - generic [ref=f2e41]: R
+            - generic [ref=f2e42]: RAPID MATCH
+            - generic [ref=f2e43]: LIVE
+            - group:
+              - generic [ref=f2e44]: C Cassian Reed 1328 09:42
+              - generic [ref=f2e45]: YOUR TURN
+              - generic [ref=f2e46]: H Hashem 1248 10:00
+              - generic [ref=f2e47]: Hashem plays first as White.
+              - generic [ref=f2e48]: No moves yet
+              - generic:
+                - generic:
+                  - button "♜ on a8 ♜" [ref=f2e49]
+                  - button "♞ on b8 ♞" [ref=f2e50]
+                  - button "♝ on c8 ♝" [ref=f2e51]
+                  - button "♛ on d8 ♛" [ref=f2e52]
+                  - button "♚ on e8 ♚" [ref=f2e53]
+                  - button "♝ on f8 ♝" [ref=f2e54]
+                  - button "♞ on g8 ♞" [ref=f2e55]
+                  - button "♜ on h8 ♜" [ref=f2e56]
+                  - button "♟ on a7 ♟" [ref=f2e57]
+                  - button "♟ on b7 ♟" [ref=f2e58]
+                  - button "♟ on c7 ♟" [ref=f2e59]
+                  - button "♟ on d7 ♟" [ref=f2e60]
+                  - button "♟ on e7 ♟" [ref=f2e61]
+                  - button "♟ on f7 ♟" [ref=f2e62]
+                  - button "♟ on g7 ♟" [ref=f2e63]
+                  - button "♟ on h7 ♟" [ref=f2e64]
+                  - button "Empty on a6" [ref=f2e65]
+                  - button "Empty on b6" [ref=f2e66]
+                  - button "Empty on c6" [ref=f2e67]
+                  - button "Empty on d6" [ref=f2e68]
+                  - button "Empty on e6" [ref=f2e69]
+                  - button "Empty on f6" [ref=f2e70]
+                  - button "Empty on g6" [ref=f2e71]
+                  - button "Empty on h6" [ref=f2e72]
+                  - button "Empty on a5" [ref=f2e73]
+                  - button "Empty on b5" [ref=f2e74]
+                  - button "Empty on c5" [ref=f2e75]
+                  - button "Empty on d5" [ref=f2e76]
+                  - button "Empty on e5" [ref=f2e77]
+                  - button "Empty on f5" [ref=f2e78]
+                  - button "Empty on g5" [ref=f2e79]
+                  - button "Empty on h5" [ref=f2e80]
+                  - button "Empty on a4" [ref=f2e81]
+                  - button "Empty on b4" [ref=f2e82]
+                  - button "Empty on c4" [ref=f2e83]
+                  - button "Empty on d4" [ref=f2e84]
+                  - button "Empty on e4" [ref=f2e85]
+                  - button "Empty on f4" [ref=f2e86]
+                  - button "Empty on g4" [ref=f2e87]
+                  - button "Empty on h4" [ref=f2e88]
+                  - button "Empty on a3" [ref=f2e89]
+                  - button "Empty on b3" [ref=f2e90]
+                  - button "Empty on c3" [ref=f2e91]
+                  - button "Empty on d3" [ref=f2e92]
+                  - button "Empty on e3" [ref=f2e93]
+                  - button "Empty on f3" [ref=f2e94]
+                  - button "Empty on g3" [ref=f2e95]
+                  - button "Empty on h3" [ref=f2e96]
+                  - button "♙ on a2 ♙" [ref=f2e97]
+                  - button "♙ on b2 ♙" [ref=f2e98]
+                  - button "♙ on c2 ♙" [ref=f2e99]
+                  - button "♙ on d2 ♙" [ref=f2e100]
+                  - button "♙ on e2 ♙" [ref=f2e101]
+                  - button "♙ on f2 ♙" [ref=f2e102]
+                  - button "♙ on g2 ♙" [ref=f2e103]
+                  - button "♙ on h2 ♙" [ref=f2e104]
+                  - button "♖ on a1 ♖" [ref=f2e105]
+                  - button "♘ on b1 ♘" [ref=f2e106]
+                  - button "♗ on c1 ♗" [ref=f2e107]
+                  - button "♕ on d1 ♕" [ref=f2e108]
+                  - button "♔ on e1 ♔" [ref=f2e109]
+                  - button "♗ on f1 ♗" [ref=f2e110]
+                  - button "♘ on g1 ♘" [ref=f2e111]
+                  - button "♖ on h1 ♖" [ref=f2e112]

@@ -1,0 +1,19 @@
+- generic [ref=f2e5]:
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - button [active] [ref=f2e27]
+            - generic [ref=f2e28]: The Salon
+            - generic [ref=f2e29]: A private table for friends
+            - generic:
+              - group:
+                - generic:
+                  - group "HOST A PRIVATE GAME Create a six-letter invitation code.":
+                    - button "CREATE INVITE" [ref=f2e30]
+                - generic [ref=f2e32]: OR
+                - generic [ref=f2e34]:
+                  - textbox "Invitation code" [ref=f2e35]
+                  - generic [ref=f2e36]: 6 characters remaining
+                - button "JOIN PRIVATE TABLE" [ref=f2e38]

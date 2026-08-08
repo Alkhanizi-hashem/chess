@@ -1,0 +1,81 @@
+- generic [ref=f3e5]:
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - button "Leave game" [active] [ref=f3e6]
+            - generic [ref=f3e7]: R
+            - generic [ref=f3e8]: RAPID MATCH
+            - generic [ref=f3e9]: LIVE
+            - generic [ref=f3e79]: P Player 634A 1200 09:42
+            - generic [ref=f3e80]: OPPONENT'S TURN
+            - generic:
+              - generic:
+                - button "White rook on h1" [ref=f3e81]
+                - button "White knight on g1" [ref=f3e82]
+                - button "White bishop on f1" [ref=f3e83]
+                - button "White king on e1" [ref=f3e84]
+                - button "White queen on d1" [ref=f3e85]
+                - button "White bishop on c1" [ref=f3e86]
+                - button "White knight on b1" [ref=f3e87]
+                - button "White rook on a1" [ref=f3e88]
+                - button "White pawn on h2" [ref=f3e89]
+                - button "White pawn on g2" [ref=f3e90]
+                - button "White pawn on f2" [ref=f3e91]
+                - button "White pawn on e2" [ref=f3e92]
+                - button "White pawn on d2" [ref=f3e93]
+                - button "White pawn on c2" [ref=f3e94]
+                - button "White pawn on b2" [ref=f3e95]
+                - button "White pawn on a2" [ref=f3e96]
+                - button "Empty square on h3" [ref=f3e97]
+                - button "Empty square on g3" [ref=f3e98]
+                - button "Empty square on f3" [ref=f3e99]
+                - button "Empty square on e3" [ref=f3e100]
+                - button "Empty square on d3" [ref=f3e101]
+                - button "Empty square on c3" [ref=f3e102]
+                - button "Empty square on b3" [ref=f3e103]
+                - button "Empty square on a3" [ref=f3e104]
+                - button "Empty square on h4" [ref=f3e105]
+                - button "Empty square on g4" [ref=f3e106]
+                - button "Empty square on f4" [ref=f3e107]
+                - button "Empty square on e4" [ref=f3e108]
+                - button "Empty square on d4" [ref=f3e109]
+                - button "Empty square on c4" [ref=f3e110]
+                - button "Empty square on b4" [ref=f3e111]
+                - button "Empty square on a4" [ref=f3e112]
+                - button "Empty square on h5" [ref=f3e113]
+                - button "Empty square on g5" [ref=f3e114]
+                - button "Empty square on f5" [ref=f3e115]
+                - button "Empty square on e5" [ref=f3e116]
+                - button "Empty square on d5" [ref=f3e117]
+                - button "Empty square on c5" [ref=f3e118]
+                - button "Empty square on b5" [ref=f3e119]
+                - button "Empty square on a5" [ref=f3e120]
+                - button "Empty square on h6" [ref=f3e121]
+                - button "Empty square on g6" [ref=f3e122]
+                - button "Empty square on f6" [ref=f3e123]
+                - button "Empty square on e6" [ref=f3e124]
+                - button "Empty square on d6" [ref=f3e125]
+                - button "Empty square on c6" [ref=f3e126]
+                - button "Empty square on b6" [ref=f3e127]
+                - button "Empty square on a6" [ref=f3e128]
+                - button "Black pawn on h7" [ref=f3e129]
+                - button "Black pawn on g7" [ref=f3e130]
+                - button "Black pawn on f7" [ref=f3e131]
+                - button "Black pawn on e7" [ref=f3e132]
+                - button "Black pawn on d7" [ref=f3e133]
+                - button "Black pawn on c7" [ref=f3e134]
+                - button "Black pawn on b7" [ref=f3e135]
+                - button "Black pawn on a7" [ref=f3e136]
+                - button "Black rook on h8" [ref=f3e137]
+                - button "Black knight on g8" [ref=f3e138]
+                - button "Black bishop on f8" [ref=f3e139]
+                - button "Black king on e8" [ref=f3e140]
+                - button "Black queen on d8" [ref=f3e141]
+                - button "Black bishop on c8" [ref=f3e142]
+                - button "Black knight on b8" [ref=f3e143]
+                - button "Black rook on a8" [ref=f3e144]
+            - generic [ref=f3e145]: P Player 6360 1200 10:00
+            - generic [ref=f3e146]: No moves yet
+            - generic [ref=f3e147]: Player 634A plays first as White.

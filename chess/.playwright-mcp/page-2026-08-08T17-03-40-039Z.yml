@@ -1,0 +1,83 @@
+- generic [ref=f4e5]:
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - button "Leave game" [active] [ref=f4e31]
+            - generic [ref=f4e32]: R
+            - generic [ref=f4e33]: RAPID MATCH
+            - generic [ref=f4e34]: OPEN
+            - group:
+              - group "Your table is open INVITATION CODE":
+                - textbox [disabled] [ref=f4e37]
+                - button "Copy invitation code" [ref=f4e38]
+              - generic [ref=f4e39]: WAITING FOR OPPONENT
+              - generic [ref=f4e40]: P Player 634A 1200 10:00
+              - generic [ref=f4e41]: No moves yet
+              - generic:
+                - generic:
+                  - button "Black rook on a8" [ref=f4e42]
+                  - button "Black knight on b8" [ref=f4e43]
+                  - button "Black bishop on c8" [ref=f4e44]
+                  - button "Black queen on d8" [ref=f4e45]
+                  - button "Black king on e8" [ref=f4e46]
+                  - button "Black bishop on f8" [ref=f4e47]
+                  - button "Black knight on g8" [ref=f4e48]
+                  - button "Black rook on h8" [ref=f4e49]
+                  - button "Black pawn on a7" [ref=f4e50]
+                  - button "Black pawn on b7" [ref=f4e51]
+                  - button "Black pawn on c7" [ref=f4e52]
+                  - button "Black pawn on d7" [ref=f4e53]
+                  - button "Black pawn on e7" [ref=f4e54]
+                  - button "Black pawn on f7" [ref=f4e55]
+                  - button "Black pawn on g7" [ref=f4e56]
+                  - button "Black pawn on h7" [ref=f4e57]
+                  - button "Empty square on a6" [ref=f4e58]
+                  - button "Empty square on b6" [ref=f4e59]
+                  - button "Empty square on c6" [ref=f4e60]
+                  - button "Empty square on d6" [ref=f4e61]
+                  - button "Empty square on e6" [ref=f4e62]
+                  - button "Empty square on f6" [ref=f4e63]
+                  - button "Empty square on g6" [ref=f4e64]
+                  - button "Empty square on h6" [ref=f4e65]
+                  - button "Empty square on a5" [ref=f4e66]
+                  - button "Empty square on b5" [ref=f4e67]
+                  - button "Empty square on c5" [ref=f4e68]
+                  - button "Empty square on d5" [ref=f4e69]
+                  - button "Empty square on e5" [ref=f4e70]
+                  - button "Empty square on f5" [ref=f4e71]
+                  - button "Empty square on g5" [ref=f4e72]
+                  - button "Empty square on h5" [ref=f4e73]
+                  - button "Empty square on a4" [ref=f4e74]
+                  - button "Empty square on b4" [ref=f4e75]
+                  - button "Empty square on c4" [ref=f4e76]
+                  - button "Empty square on d4" [ref=f4e77]
+                  - button "Empty square on e4" [ref=f4e78]
+                  - button "Empty square on f4" [ref=f4e79]
+                  - button "Empty square on g4" [ref=f4e80]
+                  - button "Empty square on h4" [ref=f4e81]
+                  - button "Empty square on a3" [ref=f4e82]
+                  - button "Empty square on b3" [ref=f4e83]
+                  - button "Empty square on c3" [ref=f4e84]
+                  - button "Empty square on d3" [ref=f4e85]
+                  - button "Empty square on e3" [ref=f4e86]
+                  - button "Empty square on f3" [ref=f4e87]
+                  - button "Empty square on g3" [ref=f4e88]
+                  - button "Empty square on h3" [ref=f4e89]
+                  - button "White pawn on a2" [ref=f4e90]
+                  - button "White pawn on b2" [ref=f4e91]
+                  - button "White pawn on c2" [ref=f4e92]
+                  - button "White pawn on d2" [ref=f4e93]
+                  - button "White pawn on e2" [ref=f4e94]
+                  - button "White pawn on f2" [ref=f4e95]
+                  - button "White pawn on g2" [ref=f4e96]
+                  - button "White pawn on h2" [ref=f4e97]
+                  - button "White rook on a1" [ref=f4e98]
+                  - button "White knight on b1" [ref=f4e99]
+                  - button "White bishop on c1" [ref=f4e100]
+                  - button "White queen on d1" [ref=f4e101]
+                  - button "White king on e1" [ref=f4e102]
+                  - button "White bishop on f1" [ref=f4e103]
+                  - button "White knight on g1" [ref=f4e104]
+                  - button "White rook on h1" [ref=f4e105]
