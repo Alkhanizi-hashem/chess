@@ -160,6 +160,25 @@ class _ActionsState extends State<_Actions> {
     }
   }
 
+  Future<void> _playBot() async {
+    final botRepository = DemoGameRepository();
+    final game = await botRepository.createBotGame(widget.player);
+    if (!mounted) {
+      botRepository.dispose();
+      return;
+    }
+    await Navigator.of(context).push(
+      MaterialPageRoute(
+        builder: (_) => GameScreen(
+          repository: botRepository,
+          player: widget.player,
+          initialGame: game,
+        ),
+      ),
+    );
+    botRepository.dispose();
+  }
+
   @override
   Widget build(BuildContext context) => Column(
     crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -196,6 +215,16 @@ class _ActionsState extends State<_Actions> {
         eyebrow: 'INVITATION CODE',
         title: 'Private match',
         description: 'Create a private table or enter a code you received.',
+      ),
+      const SizedBox(height: 12),
+      _ModeCard(
+        key: const Key('play-bot'),
+        onPressed: _playBot,
+        icon: Icons.smart_toy_outlined,
+        eyebrow: 'OFFLINE PRACTICE',
+        title: 'Play a bot',
+        description:
+            'Start immediately against a local opponent. No server needed.',
       ),
     ],
   );

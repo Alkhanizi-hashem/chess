@@ -84,6 +84,43 @@ void main() {
     expect(find.text('Black'), findsWidgets);
     expect(find.text('YOUR TURN'), findsOneWidget);
   });
+
+  testWidgets('mobile board stays above bounded move history', (tester) async {
+    await tester.binding.setSurfaceSize(const Size(390, 844));
+    addTearDown(() => tester.binding.setSurfaceSize(null));
+    final repository = _TestRepository();
+    const player = Player(id: 'white', name: 'White', rating: 1200);
+    final active = repository.service.joinGame(
+      repository.service.createGame(player).id,
+      const Player(id: 'black', name: 'Black', rating: 1200),
+    );
+    final gameWithHistory = Game(
+      id: active.id,
+      white: active.white,
+      black: active.black,
+      fen: active.fen,
+      status: active.status,
+      turn: active.turn,
+      moves: List.generate(40, (index) => 'e2e4'),
+    );
+
+    await tester.pumpWidget(
+      MaterialApp(
+        theme: regaliaTheme(),
+        home: GameScreen(
+          repository: repository,
+          player: player,
+          initialGame: gameWithHistory,
+        ),
+      ),
+    );
+
+    expect(
+      tester.getTopLeft(find.bySemanticsLabel('Black rook on a8')).dy,
+      lessThan(160),
+    );
+    expect(find.byType(Chip), findsWidgets);
+  });
 }
 
 class _TestRepository implements GameRepository {

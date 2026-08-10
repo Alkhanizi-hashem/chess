@@ -34,6 +34,7 @@ class _GameScreenState extends State<GameScreen> {
   Map<String, bool> _legalTargets = const {};
   bool _moving = false;
   bool _terminalShown = false;
+  bool _isExiting = false;
   int _remainingSeconds = 0;
 
   bool get _isWhite => _game.white.id == widget.player.id;
@@ -73,7 +74,7 @@ class _GameScreenState extends State<GameScreen> {
         ),
       );
     }
-    if (game.isTerminal && !_terminalShown) {
+    if (game.isTerminal && !_terminalShown && !_isExiting) {
       _terminalShown = true;
       WidgetsBinding.instance.addPostFrameCallback((_) => _showResult());
     }
@@ -264,10 +265,12 @@ class _GameScreenState extends State<GameScreen> {
   }
 
   Future<void> _leaveGame() async {
+    _isExiting = true;
     try {
       await widget.repository.leave(_game.id, widget.player.id);
-      if (mounted) Navigator.pop(context);
+      if (mounted) await Navigator.of(context).maybePop();
     } catch (error) {
+      _isExiting = false;
       if (mounted) {
         ScaffoldMessenger.of(
           context,
@@ -350,9 +353,9 @@ class _GameScreenState extends State<GameScreen> {
                             : SingleChildScrollView(
                                 child: Column(
                                   children: [
-                                    panel,
-                                    const SizedBox(height: 16),
                                     board,
+                                    const SizedBox(height: 16),
+                                    panel,
                                   ],
                                 ),
                               ),
@@ -500,27 +503,7 @@ class _GamePanel extends StatelessWidget {
           ).textTheme.bodyMedium?.copyWith(color: RegaliaColors.muted),
         ),
       const SizedBox(height: 14),
-      Wrap(
-        spacing: 8,
-        runSpacing: 8,
-        children: game.moves.isEmpty
-            ? [
-                Text(
-                  'No moves yet',
-                  style: Theme.of(
-                    context,
-                  ).textTheme.bodyMedium?.copyWith(color: RegaliaColors.muted),
-                ),
-              ]
-            : game.moves
-                  .asMap()
-                  .entries
-                  .map(
-                    (entry) =>
-                        Chip(label: Text('${entry.key + 1}. ${entry.value}')),
-                  )
-                  .toList(),
-      ),
+      _MoveHistory(moves: game.moves),
       if (!game.isTerminal) ...[
         const SizedBox(height: 18),
         OutlinedButton.icon(
@@ -553,6 +536,39 @@ class _GamePanel extends StatelessWidget {
       ],
     ],
   );
+}
+
+class _MoveHistory extends StatelessWidget {
+  const _MoveHistory({required this.moves});
+
+  final List<String> moves;
+
+  @override
+  Widget build(BuildContext context) {
+    if (moves.isEmpty) {
+      return Align(
+        alignment: Alignment.centerLeft,
+        child: Text(
+          'No moves yet',
+          style: Theme.of(
+            context,
+          ).textTheme.bodyMedium?.copyWith(color: RegaliaColors.muted),
+        ),
+      );
+    }
+    return SizedBox(
+      height: 42,
+      child: ListView.separated(
+        scrollDirection: Axis.horizontal,
+        itemCount: moves.length,
+        separatorBuilder: (_, _) => const SizedBox(width: 8),
+        itemBuilder: (context, index) => Chip(
+          visualDensity: VisualDensity.compact,
+          label: Text('${index + 1}. ${moves[index]}'),
+        ),
+      ),
+    );
+  }
 }
 
 class _DisconnectBanner extends StatelessWidget {

@@ -24,17 +24,7 @@ abstract class GameRepository {
 }
 
 class DemoGameRepository implements GameRepository {
-  DemoGameRepository() {
-    _service.createGame(
-      const Player(id: 'aria', name: 'Aria Vale', rating: 1384),
-    );
-    _service.createGame(
-      const Player(id: 'noah', name: 'Noah Stone', rating: 1260),
-    );
-    _service.createGame(
-      const Player(id: 'mira', name: 'Mira Chen', rating: 1512),
-    );
-  }
+  DemoGameRepository();
 
   final GameService _service = GameService();
 
@@ -46,16 +36,15 @@ class DemoGameRepository implements GameRepository {
 
   @override
   Future<Game> create(Player player, {required bool isPublic}) async {
-    final game = _service.createGame(player, isPublic: isPublic);
-    Future<void>.delayed(const Duration(seconds: 3), () {
-      if (_service.getGame(game.id).status == GameStatus.waiting) {
-        _service.joinGame(
-          game.id,
-          const Player(id: 'cassian', name: 'Cassian Reed', rating: 1328),
-        );
-      }
-    });
-    return game;
+    return _service.createGame(player, isPublic: isPublic);
+  }
+
+  Future<Game> createBotGame(Player player) async {
+    final waiting = _service.createGame(player, isPublic: false);
+    return _service.joinGame(
+      waiting.id,
+      const Player(id: 'regalia-bot', name: 'Regalia Bot', rating: 0),
+    );
   }
 
   @override
